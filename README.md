@@ -2,9 +2,9 @@
 
 ## Sobre mim
 
-Graduanda em **Sistemas de Informação** na Universidade São Judas e estou dando os primeiros passos na programação. Possuo experiência na **área contábil**, o que me deu organização, atenção a detalhes e visão de processos de negócio, e agora quero levar isso para a tecnologia.
+Graduanda em **Sistemas de Informação** pela Universidade São Judas e estou dando os primeiros passos na área de programação. Possuo experiência na **área contábil**, o que me trouxe atenção a detalhes e visão de processos de negócio, e agora quero levar isso para a tecnologia.
 
-Meu foco é **IA** e **cibersegurança**. O que mais me empolga é a parte de investigar: entender como as coisas funcionam, achar falhas e resolver problemas.
+Meu foco é **IA** e **Cibersegurança**. O que mais me empolga é a parte de investigar: entender como as coisas funcionam, achar falhas e resolver problemas.
 
 ---
 
@@ -35,6 +35,6 @@ Meu foco é **IA** e **cibersegurança**. O que mais me empolga é a parte de in
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-A67C52?style=flat-square&logo=linkedin&logoColor=F5EBDD)](www.linkedin.com/in/monica-lopes-)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A67C52?style=flat-square&logo=linkedin&logoColor=F5EBDD)](https://www.linkedin.com/in/monica-lopes-)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=D9C5B2&height=100&section=footer" width="100%" alt="" />
