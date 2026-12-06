@@ -20,9 +20,9 @@ Meu foco é **IA** e **Cibersegurança**. O que mais me empolga é a parte de in
 
 ## Interesses
 
-- **Inteligência Artificial:** 
-- **Cibersegurança:** 
-- **Dados:** 
+- **Inteligência Artificial;** 
+- **Cibersegurança;** 
+- **Dados.** 
 
 
 ## Idiomas
