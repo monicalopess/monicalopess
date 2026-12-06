@@ -43,26 +43,6 @@ Meu foco é **IA** e **cibersegurança**, e o que mais me empolga é a parte de 
 
 ---
 
-### 📊 Estatísticas
-
-<p>
-  <img
-    align="left"
-    alt="GitHub Stats"
-    height="200"
-    src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-  />
-  <img
-    align="left"
-    alt="Top Langs"
-    height="200"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&theme=tokyonight&layout=compact&langs_count=6"
-  />
-</p>
-
-<br clear="left"/>
-
----
 
 ### 📫 Contato
 
