@@ -39,7 +39,7 @@ Meu foco é **IA** e **cibersegurança**. O que mais me empolga é a parte de in
 
 ## Idiomas
 
-Português (nativo) • Inglês (em desenvolvimento) • Coreano e Francês (aprendendo)
+Português (nativo) • Inglês (em desenvolvimento)
 
 ---
 
