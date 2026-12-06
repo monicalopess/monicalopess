@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=D9C5B2&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=D9C5B2&height=100&section=header" width="100%" alt="" />
 
 ## Sobre mim
 
