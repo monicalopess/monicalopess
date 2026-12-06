@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=D9C5B2&height=200&section=header&text=Monica&fontSize=60&fontColor=5C4A3A&fontAlignY=40&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%7C%20IA%20%26%20Ciberseguran%C3%A7a&descSize=18&descAlignY=62&descColor=7A6350" width="100%" alt="Capa" />
+<img src="https://capsule-render.vercel.app/api? width="100%" alt="Capa" />
 
 <img src="foto.jpg" width="150" alt="Monica" />
 
