@@ -1,11 +1,4 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api? width="100%" alt="Capa" />
-
-<img src="foto.jpg" width="150" alt="Monica" />
-
-</div>
-
+<img src="capa.svg" width="100%" alt="Capa" />
 ## Sobre mim
 
 Oi! Eu sou a Monica. Estudo **Sistemas de Informação** na Universidade São Judas e estou dando os primeiros passos na programação. Trabalho como **jovem aprendiz na área contábil**, o que me deu organização, atenção a detalhes e visão de processos de negócio, e agora quero levar isso para a tecnologia.
