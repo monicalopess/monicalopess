@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-Oi! Eu sou a Monica. Estudo **Sistemas de Informação** na Universidade São Judas e estou dando os primeiros passos na programação. Trabalho como **jovem aprendiz na área contábil**, o que me deu organização, atenção a detalhes e visão de processos de negócio, e agora quero levar isso para a tecnologia.
+Graduanda em **Sistemas de Informação** na Universidade São Judas e estou dando os primeiros passos na programação. Possuo experiência na **área contábil**, o que me deu organização, atenção a detalhes e visão de processos de negócio, e agora quero levar isso para a tecnologia.
 
 Meu foco é **IA** e **cibersegurança**. O que mais me empolga é a parte de investigar: entender como as coisas funcionam, achar falhas e resolver problemas.
 
@@ -21,28 +21,17 @@ Meu foco é **IA** e **cibersegurança**. O que mais me empolga é a parte de in
 
 ## Interesses
 
-- **Inteligência Artificial:** aprendizado de máquina, dados e automação
-- **Cibersegurança:** análise, investigação e segurança da informação
-- **Dados:** análise e organização de informações
+- **Inteligência Artificial:** 
+- **Cibersegurança:** 
+- **Dados:** 
 
-## Estudando agora
-
-- Algoritmos e estruturas de dados em Java
-- Lógica de programação e boas práticas
-- Fundamentos de Python, Linux e redes
 
 ## Idiomas
 
-Português (nativo) • Inglês (em desenvolvimento)
+- Português (nativo) 
+- Inglês (em desenvolvimento)
 
 ---
-
-## Estatísticas
-
-<p align="center">
-  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&hide_border=false&bg_color=F5EBDD&title_color=5C4A3A&text_color=5C4A3A&icon_color=A67C52&border_color=D9C5B2&locale=pt-br" />
-  <img height="170" alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&bg_color=F5EBDD&title_color=5C4A3A&text_color=5C4A3A&border_color=D9C5B2" />
-</p>
 
 ## Contato
 
