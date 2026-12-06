@@ -1,4 +1,3 @@
-<img src="capa (1).svg" width="100%" alt="Capa (1)" />
 
 ## Sobre mim
 
