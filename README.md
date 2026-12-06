@@ -1,4 +1,5 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=D9C5B2&height=100&section=header" width="100%" alt="" />
+
 ## Sobre mim
 
 Graduanda em **Sistemas de Informação** pela Universidade São Judas e estou dando os primeiros passos na área de programação. Possuo experiência na **área contábil**, o que me trouxe atenção a detalhes e visão de processos de negócio, e agora quero levar isso para a tecnologia.
