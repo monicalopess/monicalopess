@@ -1,4 +1,4 @@
-<img src="capa.svg" width="100%" alt="Capa (1)" />
+<img src="capa(1).svg" width="100%" alt="Capa (1)" />
 ## Sobre mim
 
 Oi! Eu sou a Monica. Estudo **Sistemas de Informação** na Universidade São Judas e estou dando os primeiros passos na programação. Trabalho como **jovem aprendiz na área contábil**, o que me deu organização, atenção a detalhes e visão de processos de negócio, e agora quero levar isso para a tecnologia.
