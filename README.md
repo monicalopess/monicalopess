@@ -52,6 +52,6 @@ Português (nativo) • Inglês (em desenvolvimento) • Coreano e Francês (apr
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-A67C52?style=flat-square&logo=linkedin&logoColor=F5EBDD)](COLE-SEU-LINK-DO-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A67C52?style=flat-square&logo=linkedin&logoColor=F5EBDD)](www.linkedin.com/in/monica-lopes-)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=D9C5B2&height=100&section=footer" width="100%" alt="" />
