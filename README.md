@@ -1,49 +1,57 @@
-# 👩🏻‍💻 Monica
+<div align="center">
 
-**`Estudante de Sistemas de Informação | Interesse em IA e Cibersegurança`**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=D9C5B2&height=200&section=header&text=Monica&fontSize=60&fontColor=5C4A3A&fontAlignY=40&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%7C%20IA%20%26%20Ciberseguran%C3%A7a&descSize=18&descAlignY=62&descColor=7A6350" width="100%" alt="Capa" />
 
-Me chamo Monica e estou cursando **Sistemas de Informação** na Universidade São Judas e dando os primeiros passos na programação. Trabalho como **jovem aprendiz na área contábil**, o que me deu uma base de organização, atenção a detalhes e visão de processos de negócio, e agora quero levar isso para a área de tecnologia.
+<img src="foto.jpg" width="150" alt="Monica" />
 
-Meu foco é **IA** e **cibersegurança**, e o que mais me empolga é a parte de **investigar**: entender como as coisas funcionam, achar falhas e resolver problemas.
+</div>
+
+## Sobre mim
+
+Oi! Eu sou a Monica. Estudo **Sistemas de Informação** na Universidade São Judas e estou dando os primeiros passos na programação. Trabalho como **jovem aprendiz na área contábil**, o que me deu organização, atenção a detalhes e visão de processos de negócio, e agora quero levar isso para a tecnologia.
+
+Meu foco é **IA** e **cibersegurança**. O que mais me empolga é a parte de investigar: entender como as coisas funcionam, achar falhas e resolver problemas.
 
 ---
 
-### 🌱 Em desenvolvimento
+## Em desenvolvimento
 
 <p>
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-5C4A3A?style=flat-square&logo=openjdk&logoColor=F5EBDD" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-5C4A3A?style=flat-square&logo=python&logoColor=F5EBDD" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-5C4A3A?style=flat-square&logo=postgresql&logoColor=F5EBDD" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-5C4A3A?style=flat-square&logo=git&logoColor=F5EBDD" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-5C4A3A?style=flat-square&logo=github&logoColor=F5EBDD" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-5C4A3A?style=flat-square&logo=linux&logoColor=F5EBDD" />
 </p>
 
----
+## Interesses
 
-### 🎯 Áreas de interesse
+- **Inteligência Artificial:** aprendizado de máquina, dados e automação
+- **Cibersegurança:** análise, investigação e segurança da informação
+- **Dados:** análise e organização de informações
 
-- 🤖 **Inteligência Artificial**: aprendizado de máquina, dados e automação
-- 🔐 **Cibersegurança**: análise, investigação e segurança da informação
-- 📊 **Dados**: análise e organização de informações
+## Estudando agora
 
----
-
-### 📚 Estudando agora
-
-- Algoritmos e estruturas de dados (Java)
+- Algoritmos e estruturas de dados em Java
 - Lógica de programação e boas práticas
 - Fundamentos de Python, Linux e redes
 
----
+## Idiomas
 
-### 🌍 Idiomas
-
-🇧🇷 Português (nativo) • 🇺🇸 Inglês (em desenvolvimento) 
+Português (nativo) • Inglês (em desenvolvimento) • Coreano e Francês (aprendendo)
 
 ---
 
+## Estatísticas
 
-### 📫 Contato
+<p align="center">
+  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&hide_border=false&bg_color=F5EBDD&title_color=5C4A3A&text_color=5C4A3A&icon_color=A67C52&border_color=D9C5B2&locale=pt-br" />
+  <img height="170" alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=6&bg_color=F5EBDD&title_color=5C4A3A&text_color=5C4A3A&border_color=D9C5B2" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/monica-lopes-)
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A67C52?style=flat-square&logo=linkedin&logoColor=F5EBDD)](COLE-SEU-LINK-DO-LINKEDIN)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=D9C5B2&height=100&section=footer" width="100%" alt="" />
